@@ -425,6 +425,11 @@ export function Autocomplete(props: {
         onSelect: () => command.trigger("opencode.status"),
       },
       {
+        display: "/stats",
+        description: "show token usage statistics",
+        onSelect: () => command.trigger("opencode.stats"),
+      },
+      {
         display: "/mcp",
         description: "toggle MCPs",
         onSelect: () => command.trigger("mcp.list"),
